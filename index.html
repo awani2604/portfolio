@@ -1,0 +1,430 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Awani Rashmi | Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700;800&display=swap" rel="stylesheet" />
+  <link href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css" rel="stylesheet" />
+  <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+</head>
+<body>
+
+  <canvas id="particleCanvas"></canvas>
+
+  <!-- ===== NAVBAR ===== -->
+  <nav class="navbar">
+    <div class="logo">Portfolio<span>.</span></div>
+    <ul class="nav-links">
+      <li><a href="#home" class="active">Home</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#portfolio">Portfolio</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <button class="dark-toggle" id="darkToggle" title="Toggle Theme">🌙</button>
+    <div class="hamburger" id="hamburger">
+      <span></span><span></span><span></span>
+    </div>
+  </nav>
+
+  <!-- ===== HERO ===== -->
+  <section class="hero" id="home">
+    <div class="hero-left">
+      <div class="intro-tag">Hi, I'm </div>
+      <h1 class="hero-name">
+        Awani <br>
+        <span>Rashmi</span>
+      </h1>
+      <div class="hero-role">
+        <span id="typed-text"></span><span class="cursor">|</span>
+      </div>
+      <p class="hero-desc">
+        I build modern, responsive and user friendly websites and web applications.
+      </p>
+      <div class="hero-btns">
+        <a href="#portfolio" class="btn btn-primary" id="primaryBtn">View Projects</a>
+        <a href="#contact" class="btn btn-outline">Contact Me</a>
+      </div>
+      <div class="socials">
+        <a href="https://github.com/awani2604" title="GitHub"><i class='bx bxl-github'></i></a>
+        <a href="https://www.linkedin.com/in/awani-rashmi-2604/" title="LinkedIn"><i class='bx bxl-linkedin'></i></a>
+        <a href="https://www.instagram.com/awani.rashmi26/" title="Instagram"><i class='bx bxl-instagram'></i></a>
+      </div>
+    </div>
+
+    <div class="hero-right">
+      <div class="avatar-wrap">
+        <div class="hi-badge">
+          <svg viewBox="0 0 90 75" xmlns="http://www.w3.org/2000/svg">
+            <defs>
+              <linearGradient id="cloudGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                <stop offset="0%" style="stop-color:#e040fb"/>
+                <stop offset="50%" style="stop-color:#c020d0"/>
+                <stop offset="100%" style="stop-color:#a855f7"/>
+              </linearGradient>
+            </defs>
+            <circle cx="45" cy="35" r="22" fill="url(#cloudGrad)"/>
+            <circle cx="25" cy="39" r="16" fill="url(#cloudGrad)"/>
+            <circle cx="65" cy="39" r="16" fill="url(#cloudGrad)"/>
+            <circle cx="33" cy="25" r="14" fill="url(#cloudGrad)"/>
+            <circle cx="57" cy="23" r="14" fill="url(#cloudGrad)"/>
+            <circle cx="45" cy="17" r="13" fill="url(#cloudGrad)"/>
+          </svg>
+          <span>!?</span>
+        </div>
+        <div class="ai-badge role-badge">🎨</div>
+        <div class="folder-badge role-badge"><i class='bx bx-folder'></i></div>
+        <div class="adobe role-badge">Ps</div>
+        <div class="geo-triangle"></div>
+        <div class="geo-square"></div>
+        <div class="geo-circle"></div>
+        <div class="avatar-glow"></div>
+        <div class="avatar-ring"></div>
+        <div class="avatar-img"></div>
+        <div class="avatar-character char-visible" data-role="0">
+          <img src="Assets/designer.png" alt="Designer">
+        </div>
+        <div class="avatar-character char-hidden" data-role="1">
+          <img src="Assets/problem_solver.png" alt="Problem Solver">
+        </div>
+        <div class="avatar-character char-hidden" data-role="2">
+          <img src="Assets/webdev.png" alt="Web Developer">
+        </div>
+        <div class="float-dot dot1"></div>
+        <div class="float-dot dot2"></div>
+        <div class="float-dot dot3"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== ABOUT + JOURNEY ===== -->
+  <section class="about-section" id="about">
+    <div class="about-inner">
+      <div class="about-img-box">
+        <img src="Assets/photo.png" alt="About Awani" onerror="this.style.display='none'"/>
+      </div>
+      <div class="about-content">
+        <p class="section-tag">WHO I AM</p>
+        <h2 class="about-heading">About Me</h2>
+        <p class="about-desc">
+          I'm a passionate frontend developer who loves building beautiful and functional websites.
+          I specialize in creating modern, responsive web experiences with clean and efficient code.
+        </p>
+        <div class="skills-block">
+          <h3 class="skills-title">SKILLS</h3>
+          <div class="skill-item">
+            <div class="skill-label"><span>HTML</span><span>90%</span></div>
+            <div class="skill-bar"><div class="skill-fill" data-width="90"></div></div>
+          </div>
+          <div class="skill-item">
+            <div class="skill-label"><span>CSS</span><span>85%</span></div>
+            <div class="skill-bar"><div class="skill-fill" data-width="85"></div></div>
+          </div>
+          <div class="skill-item">
+            <div class="skill-label"><span>JavaScript</span><span>80%</span></div>
+            <div class="skill-bar"><div class="skill-fill" data-width="80"></div></div>
+          </div>
+          <div class="skill-item">
+            <div class="skill-label"><span>React</span><span>75%</span></div>
+            <div class="skill-bar"><div class="skill-fill" data-width="75"></div></div>
+          </div>
+          <div class="skill-item">
+            <div class="skill-label"><span>Node.js</span><span>65%</span></div>
+            <div class="skill-bar"><div class="skill-fill" data-width="65"></div></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="journey-wrap">
+      <h2 class="journey-title">My Journey</h2>
+      <div class="timeline">
+        <div class="timeline-item">
+          <div class="timeline-icon">🎓</div>
+          <div class="timeline-line"></div>
+          <div class="timeline-content">
+            <h4>2024</h4>
+            <p>Began my journey with HTML, CSS and JavaScript. Built my first static websites.</p>
+          </div>
+        </div>
+        <div class="timeline-item">
+          <div class="timeline-icon">🚀</div>
+          <div class="timeline-line"></div>
+          <div class="timeline-content">
+            <h4>2025</h4>
+            <p>Explored Frontend Development. Learned React.js and built multiple projects.</p>
+          </div>
+        </div>
+        <div class="timeline-item">
+          <div class="timeline-icon">⚡</div>
+          <div class="timeline-line last"></div>
+          <div class="timeline-content">
+            <h4>2026</h4>
+            <p>Full Stack Development. Learning backend technologies and building full stack applications.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== PORTFOLIO ===== -->
+  <section class="portfolio-section" id="portfolio">
+    <p class="section-tag">MY WORK</p>
+    <h2 class="section-heading">My Portfolio</h2>
+
+    <!-- Filter buttons — data-filter values match data-cat below -->
+    <div class="filter-btns">
+      <button class="filter-btn active" data-filter="all">All</button>
+      <button class="filter-btn" data-filter="react">React</button>
+      <button class="filter-btn" data-filter="js">JavaScript</button>
+      <button class="filter-btn" data-filter="uiux">UI/UX</button>
+      <button class="filter-btn" data-filter="fullstack">Full Stack</button>
+    </div>
+
+    <div class="projects-grid" id="projects-grid">
+
+      <!-- Weather App → React + JS -->
+      <div class="project-card" data-cat="react js">
+        <div class="project-img weather"><div class="project-preview">🌤️</div></div>
+        <div class="project-info">
+          <h3>Weather App</h3>
+          <p>React | API | CSS</p>
+        </div>
+        <a href="https://weather-app-lovat-nu-48.vercel.app" target="_blank" class="project-link">↗</a>
+      </div>
+
+      <!-- Portfolio → JS + UI/UX -->
+      <div class="project-card" data-cat="js uiux">
+        <div class="project-img portf"><div class="project-preview">🖥️</div></div>
+        <div class="project-info">
+          <h3>Portfolio Website</h3>
+          <p>HTML | CSS | JavaScript</p>
+        </div>
+        <a href="#" class="project-link">↗</a>
+      </div>
+
+      <!-- Food Ordering App → React + Full Stack + UI/UX -->
+      <div class="project-card" data-cat="react uiux">
+        <div class="project-img ecom"><div class="project-preview">🍔</div></div>
+        <div class="project-info">
+          <h3>Food Ordering App</h3>
+          <p>React | UI/UX | Tailwind CSS</p>
+        </div>
+        <a href="https://flamehouse.vercel.app" target="_blank" class="project-link">↗</a>
+      </div>
+
+      <!-- Designs → UI/UX only -->
+      <div class="project-card" data-cat="uiux">
+        <div class="project-img task"><div class="project-preview">🎨</div></div>
+        <div class="project-info">
+          <h3>Designs</h3>
+          <p>UI/UX Design</p>
+        </div>
+        <a href="https://drive.google.com/drive/folders/1Hp_-oqtWktVvORTCsaCDHLrEQan4gqmI" target="_blank" class="project-link">↗</a>
+      </div>
+
+    </div>
+
+    <div class="view-more-wrap">
+      <button class="btn btn-primary">View More Projects</button>
+    </div>
+  </section>
+
+  <!-- ===== CONTACT ===== -->
+  <section class="contact-section" id="contact">
+    <p class="section-tag">GET IN TOUCH</p>
+    <h2 class="section-heading">Contact Me</h2>
+    <div class="contact-inner">
+      <div class="contact-left">
+        <h3>Let's Connect</h3>
+        <p>I'm currently available for freelance work or full-time opportunities.</p>
+        <div class="contact-info-list">
+          <div class="contact-info-item">
+            <span class="contact-icon">✉️</span>
+            <div><small>Email</small><p>awanirashmi@example.com</p></div>
+          </div>
+          <div class="contact-info-item">
+            <span class="contact-icon">📞</span>
+            <div><small>Phone</small><p>+91 7267919815</p></div>
+          </div>
+          <div class="contact-info-item">
+            <span class="contact-icon">📍</span>
+            <div><small>Location</small><p>India</p></div>
+          </div>
+        </div>
+        <div class="contact-socials">
+          <p>Follow Me</p>
+          <div class="socials">
+            <a href="https://github.com/awani2604" title="GitHub"><i class='bx bxl-github'></i></a>
+            <a href="https://www.linkedin.com/in/awani-rashmi-2604/" title="LinkedIn"><i class='bx bxl-linkedin'></i></a>
+            <a href="https://www.instagram.com/awani.rashmi26/" title="Instagram"><i class='bx bxl-instagram'></i></a>
+          </div>
+        </div>
+      </div>
+      <div class="contact-right">
+        <div class="contact-form">
+          <input type="text"  class="form-input" placeholder="Your Name" />
+          <input type="email" class="form-input" placeholder="Your Email" />
+          <input type="text"  class="form-input" placeholder="Subject" />
+          <textarea class="form-input form-textarea" placeholder="Your Message"></textarea>
+          <button class="btn btn-primary send-btn" onclick="sendMessage()">Send Message ✈️</button>
+          <p class="form-success" id="form-success" style="display:none">✅ Message has been sent! Check your email.</p>
+          <p class="form-error"   id="form-error"   style="display:none">❌ Error sending message. Please try again later.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <div class="footer-inner">
+      <div class="footer-col">
+        <div class="logo footer-logo">Portfolio<span>.</span></div>
+        <p class="footer-tagline">Building modern and responsive web experiences.</p>
+        <div class="socials footer-socials">
+          <a href="https://github.com/awani2604" title="GitHub"><i class='bx bxl-github'></i></a>
+          <a href="https://www.linkedin.com/in/awani-rashmi-2604/" title="LinkedIn"><i class='bx bxl-linkedin'></i></a>
+          <a href="https://www.instagram.com/awani.rashmi26/" title="Instagram"><i class='bx bxl-instagram'></i></a>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h4>Quick Links</h4>
+        <ul class="footer-links">
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#portfolio">Portfolio</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Services</h4>
+        <ul class="footer-links">
+          <li><a href="#">Web Development</a></li>
+          <li><a href="#">UI/UX Design</a></li>
+          <li><a href="#">Frontend Development</a></li>
+          <li><a href="#">Backend Development</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Let's Talk</h4>
+        <div class="footer-contact">
+          <p><strong>Email</strong></p>
+          <p>awanirashmi@example.com</p>
+          <br/>
+          <p><strong>Phone</strong></p>
+          <p>+91 7267919815</p>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2026 Awani Rashmi. All rights reserved.</p>
+      <span>💜</span>
+    </div>
+  </footer>
+
+  <!-- ===== SCRIPTS ===== -->
+  <script src="js/particles.js"></script>
+  <script src="js/main.js"></script>
+  <script>
+    emailjs.init('U1vxf_dtsn2U51_9T');
+
+    function initSkillBars() {
+      const fills = document.querySelectorAll('.skill-fill');
+      const observer = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+          if (entry.isIntersecting) {
+            entry.target.style.width = entry.target.getAttribute('data-width') + '%';
+            observer.unobserve(entry.target);
+          }
+        });
+      }, { threshold: 0.3 });
+      fills.forEach(f => observer.observe(f));
+    }
+
+    function initPortfolioFilter() {
+      const btns  = document.querySelectorAll('.filter-btn');
+      const cards = document.querySelectorAll('.project-card');
+      btns.forEach(btn => {
+        btn.addEventListener('click', () => {
+          btns.forEach(b => b.classList.remove('active'));
+          btn.classList.add('active');
+          const filter = btn.getAttribute('data-filter');
+          cards.forEach(card => {
+            const cats = card.getAttribute('data-cat') || '';
+            if (filter === 'all' || cats.split(' ').includes(filter)) {
+              card.classList.remove('hidden');
+            } else {
+              card.classList.add('hidden');
+            }
+          });
+        });
+      });
+    }
+
+    function initScrollReveal() {
+      const targets = document.querySelectorAll(
+        '.about-inner, .journey-wrap, .project-card, .contact-inner, .timeline-item, .footer-col'
+      );
+      targets.forEach(el => el.classList.add('reveal'));
+      const observer = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add('visible');
+            observer.unobserve(entry.target);
+          }
+        });
+      }, { threshold: 0.1 });
+      targets.forEach(el => observer.observe(el));
+    }
+
+    function sendMessage() {
+      const nameEl    = document.querySelector('.form-input[placeholder="Your Name"]');
+      const emailEl   = document.querySelector('.form-input[placeholder="Your Email"]');
+      const subjectEl = document.querySelector('.form-input[placeholder="Subject"]');
+      const msgEl     = document.querySelector('.form-textarea');
+      const btn       = document.querySelector('.send-btn');
+      const success   = document.getElementById('form-success');
+      const errorEl   = document.getElementById('form-error');
+
+      let valid = true;
+      [nameEl, emailEl, subjectEl, msgEl].forEach(el => {
+        if (!el.value.trim()) { el.style.borderColor = '#ef4444'; valid = false; }
+        else { el.style.borderColor = 'rgba(168,85,247,0.2)'; }
+      });
+      if (!valid) return;
+
+      btn.textContent = 'Sending...';
+      btn.disabled = true;
+
+      emailjs.send('service_8rvbi3v', 'template_w49dgar', {
+        from_name:  nameEl.value.trim(),
+        from_email: emailEl.value.trim(),
+        subject:    subjectEl.value.trim(),
+        message:    msgEl.value.trim(),
+      })
+      .then(() => {
+        [nameEl, emailEl, subjectEl, msgEl].forEach(el => el.value = '');
+        btn.textContent = 'Send Message ✈️';
+        btn.disabled = false;
+        success.style.display = 'block';
+        setTimeout(() => success.style.display = 'none', 4000);
+      })
+      .catch(err => {
+        btn.textContent = 'Send Message ✈️';
+        btn.disabled = false;
+        errorEl.style.display = 'block';
+        setTimeout(() => errorEl.style.display = 'none', 4000);
+        console.error(err);
+      });
+    }
+
+    document.addEventListener('DOMContentLoaded', () => {
+      initSkillBars();
+      initPortfolioFilter();
+      initScrollReveal();
+    });
+  </script>
+
+</body>
+</html>

@@ -1,0 +1,76 @@
+<!-- EmailJS Library -->
+<script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@3/dist/email.min.js"></script>
+
+<section class="contact-section" id="contact">
+
+  <p class="section-tag">GET IN TOUCH</p>
+  <h2 class="section-heading">Contact Me</h2>
+
+  <div class="contact-inner">
+
+    <!-- Left: Info -->
+    <div class="contact-left">
+      <h3>Let's Connect</h3>
+      <p>I'm currently available for freelance work or full-time opportunities.</p>
+
+      <div class="contact-info-list">
+        <div class="contact-info-item">
+          <span class="contact-icon">✉️</span>
+          <div>
+            <small>Email</small>
+            <p>arjunsharma@example.com</p>
+          </div>
+        </div>
+        <div class="contact-info-item">
+          <span class="contact-icon">📞</span>
+          <div>
+            <small>Phone</small>
+            <p>+91 7267919815</p>
+          </div>
+        </div>
+        <div class="contact-info-item">
+          <span class="contact-icon">📍</span>
+          <div>
+            <small>Location</small>
+            <p>India</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="contact-socials">
+        <p>Follow Me</p>
+        <div class="socials">
+          <a href="#" title="GitHub"><i class='bx bxl-github'></i></a>
+          <a href="#" title="LinkedIn"><i class='bx bxl-linkedin'></i></a>
+          <a href="#" title="Instagram"><i class='bx bxl-instagram'></i></a>
+          <a href="#" title="Twitter"><i class='bx bxl-twitter'></i></a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Right: Form -->
+    <div class="contact-right">
+      <div class="contact-form">
+        <input type="text"  class="form-input" placeholder="Your Name" />
+        <input type="email" class="form-input" placeholder="Your Email" />
+        <input type="text"  class="form-input" placeholder="Subject" />
+        <textarea class="form-input form-textarea" placeholder="Your Message"></textarea>
+
+        <button class="btn btn-primary send-btn" onclick="sendMessage()">
+          Send Message ✈️
+        </button>
+
+        <!-- Success message -->
+        <p class="form-success" id="form-success" style="display:none">
+          ✅ Message bhej diya! Gmail check karo.
+        </p>
+
+        <!-- Error message -->
+        <p class="form-error" id="form-error" style="display:none">
+          ❌ Kuch error aaya. Thodi der baad try karo.
+        </p>
+      </div>
+    </div>
+
+  </div>
+</section>
